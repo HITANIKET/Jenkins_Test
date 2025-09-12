@@ -15,7 +15,7 @@ pipeline {
               --driver=oracle.jdbc.OracleDriver ^
               --url="jdbc:oracle:thin:@//45.114.142.57:1522/OFSDV" ^
               --changeLogFile=changelog.xml ^
-              --username=%HITSMST% --password=%HITSMST% ^
+              --username=%DB_USER% --password=%DB_PASS% ^
               update
           """
         }
